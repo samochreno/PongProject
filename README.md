@@ -24,6 +24,8 @@ Pong is a small game, so this one is about how a hit *feels*. A single paddle re
 
 ## Videos
 
+GitHub can't play larger videos in the browser. Open one and choose **View raw** to download it.
+
 | Video | Length | What it shows |
 |---|---|---|
 | [Gameplay](docs/videos/02-gameplay-rally.mp4) | 0:33 | A full rally, wall bounces and a point |
